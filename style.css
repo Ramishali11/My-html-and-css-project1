@@ -1,0 +1,22 @@
+body{
+ background-color: black;
+ background-image: url(car\ photo.jpeg);
+ background-size: cover;
+    color: black;
+    text-align: center;
+    font-style: arial: san-sarif;
+    margin: 0;
+   
+}
+button{
+    background-color: chocolate;
+    margin: 5px;
+    font-size: x-large;
+    border-radius: 10px;
+    hover
+}
+#one{
+    margin: 40px;
+    
+}
+
